@@ -17,6 +17,10 @@
 
 ### ⚡ À propos / Focus actuel
 
+<table>
+  <tr>
+    <td width="63%">
+
 ```yaml
 role: "Technicien Supérieur Systèmes & Réseaux (TSSR)"
 infrastructure:
@@ -27,6 +31,13 @@ homelab: "Cluster self-hosted (reverse proxy, VPN, automatisation & services web
 dev_&_scripting: "PowerShell, C# (.NET/WPF), Python, Node.js / PixiJS"
 cybersecurity: "CTF (HackTheBox, Root-Me), hardening & veille CVE"
 ```
+
+    </td>
+    <td width="37%" align="center">
+      <img src="./assets/aizen.gif" width="100%" alt="Aizen" />
+    </td>
+  </tr>
+</table>
 
 ---
 
