@@ -30,7 +30,7 @@ infrastructure:
   - "Réseaux & Sécurité (pfSense, VLANs, WireGuard, Traefik, Cloudflare)"
 homelab: "Cluster self-hosted (reverse proxy, VPN, automatisation & web services)"
 dev_&_scripting: "PowerShell, C# (.NET/WPF), Python, Node.js / PixiJS"
-cybersecurity: "CTF (HackTheBox, Root-Me), hardening & veille CVE"
+cybersecurity: "CTF (HackTheBox, Root-Me), hardening & CVE monitoring"
 ```
 
 ---
