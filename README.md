@@ -28,7 +28,7 @@ infrastructure:
   - "Windows Server (Active Directory, GPO, LAPS, BitLocker, WSUS)"
   - "Linux (Debian, Ubuntu, Kali/Parrot) & Virtualisation (Proxmox VE)"
   - "Réseaux & Sécurité (pfSense, VLANs, WireGuard, Traefik, Cloudflare)"
-homelab: "Cluster self-hosted (reverse proxy, VPN, automatisation & services web)"
+homelab: "Cluster self-hosted (reverse proxy, VPN, automatisation & web services)"
 dev_&_scripting: "PowerShell, C# (.NET/WPF), Python, Node.js / PixiJS"
 cybersecurity: "CTF (HackTheBox, Root-Me), hardening & veille CVE"
 ```
