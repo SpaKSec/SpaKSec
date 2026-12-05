@@ -7,7 +7,7 @@
 
 <!-- Bannière animée façon terminal -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=110&lines=Hey%2C+I'm+SpaK+%F0%9F%91%BE;SysAdmin+%26+Network+Technician+%7C+Cybersecurity;Homelab+Builder+%26+Tool%2FGame+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=110&lines=Hey%2C+I'm+SpaK+%F0%9F%91%BE;SysAdmin+%26+Network+Technician+%7C+Cybersecurity;Homelab+Builder+%26+Tool%2FScript+Developer" alt="Typing SVG" />
 </a>
 
 <p>
