@@ -34,7 +34,7 @@ cybersecurity: "CTF (HackTheBox, Root-Me), hardening & veille CVE"
 
     </td>
     <td width="37%" align="center">
-      <img src="./assets/aizen.gif" width="100%" alt="Aizen" />
+      <img src="./assets/Aizen.gif" width="100%" alt="Aizen" />
     </td>
   </tr>
 </table>
