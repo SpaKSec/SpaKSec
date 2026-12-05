@@ -26,3 +26,10 @@ infrastructure:
 homelab: "Cluster self-hosted (reverse proxy, VPN, automatisation & services web)"
 dev_&_scripting: "PowerShell, C# (.NET/WPF), Python, Node.js / PixiJS"
 cybersecurity: "CTF (HackTheBox, Root-Me), hardening & veille CVE"
+```
+
+---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SpaKSec/SpaKSec/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</div>
