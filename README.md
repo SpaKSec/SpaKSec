@@ -18,8 +18,8 @@
 ### ⚡ À propos / Focus actuel
 
 <table>
-  <tr>
-    <td width="63%">
+<tr>
+<td width="63%">
 
 ```yaml
 role: "Technicien Supérieur Systèmes & Réseaux (TSSR)"
@@ -32,11 +32,11 @@ dev_&_scripting: "PowerShell, C# (.NET/WPF), Python, Node.js / PixiJS"
 cybersecurity: "CTF (HackTheBox, Root-Me), hardening & veille CVE"
 ```
 
-    </td>
-    <td width="37%" align="center">
-      <img src="./assets/Aizen.gif" width="100%" alt="Aizen" />
-    </td>
-  </tr>
+</td>
+<td width="37%" align="center">
+<img src="https://raw.githubusercontent.com/SpaKSec/SpaKSec/main/assets/Aizen.gif" width="100%" alt="Aizen" />
+</td>
+</tr>
 </table>
 
 ---
